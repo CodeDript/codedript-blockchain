@@ -8,7 +8,7 @@ async function main() {
   // if using ethers v5 (hardhat default older), use await simpleStorage.deployed();
 
   // print address
-  const addr = simpleStorage.getAddress ? simpleStorage.getAddress() : simpleStorage.address;
+  const addr = simpleStorage.getAddress ? await simpleStorage.getAddress() : simpleStorage.address;
   console.log("SimpleStorage deployed to:", addr);
 }
 
