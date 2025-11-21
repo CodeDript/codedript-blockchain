@@ -6,6 +6,8 @@
     "hardhat": "^2.27.0"
   },
   "dependencies": {
-    "@thirdweb-dev/contracts": "^3.15.0"
+    "@thirdweb-dev/contracts": "^3.15.0",
+    "dotenv": "^17.2.3",
+    "ethers": "^6.15.0"
   }
 }
