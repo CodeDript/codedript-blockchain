@@ -3,7 +3,7 @@ async function main() {
   console.log("Using signer:", signer.address);
 
   // replace with the deployed address from the deploy step
-  const deployedAddress = process.env.LOCAL_CONTRACT_ADDRESS || "PASTE_LOCAL_ADDRESS_HERE";
+  const deployedAddress = process.env.CONTRACT_ADDRESS || "PASTE_LOCAL_ADDRESS_HERE";
 
   const SimpleStorage = await ethers.getContractFactory("SimpleStorage");
   const simple = await SimpleStorage.attach(deployedAddress);
