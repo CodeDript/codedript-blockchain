@@ -2,8 +2,7 @@ async function main() {
   const [deployer] = await ethers.getSigners();
   console.log("Deploying with", deployer.address);
 
-  const SimpleStorage = await ethers.getContractFactory("SimpleStorage");
-  console.log("bytecode:", SimpleStorage.bytecode);
+  const SimpleStorage = await ethers.getContractFactory("Agreement");
   const simpleStorage = await SimpleStorage.deploy();
   await simpleStorage.waitForDeployment?.(); // ethers v6 compatibility check
   // if using ethers v5 (hardhat default older), use await simpleStorage.deployed();
