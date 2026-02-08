@@ -2,14 +2,14 @@ async function main() {
   const [deployer] = await ethers.getSigners();
   console.log("Deploying with", deployer.address);
 
-  const SimpleStorage = await ethers.getContractFactory("Agreement");
-  const simpleStorage = await SimpleStorage.deploy();
-  await simpleStorage.waitForDeployment?.(); // ethers v6 compatibility check
-  // if using ethers v5 (hardhat default older), use await simpleStorage.deployed();
+  const Agreement = await ethers.getContractFactory("Agreement");
+  const agreement = await Agreement.deploy();
+  await agreement.waitForDeployment?.(); // ethers v6 compatibility check
+  // if using ethers v5 (hardhat default older), use await agreement.deployed();
 
   // print address
-  const addr = simpleStorage.getAddress ? await simpleStorage.getAddress() : simpleStorage.address;
-  console.log("SimpleStorage deployed to:", addr);
+  const addr = agreement.getAddress ? await agreement.getAddress() : agreement.address;
+  console.log("Agreement Contract deployed to:", addr);
 }
 
 main()

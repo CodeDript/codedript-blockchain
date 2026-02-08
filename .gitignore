@@ -142,3 +142,7 @@ dist
 # Uploads
 uploads/
 temp/
+
+
+artifacts/
+cache/
